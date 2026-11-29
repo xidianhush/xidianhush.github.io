@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-11-28 09:10（北京时间）
+> 最后更新：2026-11-29 09:06（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -8,6 +8,10 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
+| 11月29日* | DeepSeek | 符号工作易替代辨析 | 1 | [打开](https://chat.deepseek.com/share/4f48ba8soysex062yq) |
+| 11月28日* | DeepSeek | 电路物理感悟讨论 | 3 | [打开](https://chat.deepseek.com/share/xobkxy7qfhkjptnbzu) |
+| 11月28日* | DeepSeek | 电压电流本质探秘 | 10 | [打开](https://chat.deepseek.com/share/wzg8su1orm2z24dw03) |
+| 11月28日* | DeepSeek | TokenPlan生图生视频 | 1 | [打开](https://chat.deepseek.com/share/j0f9h09ssfu1ygy8lh) |
 | 11月27日* | DeepSeek | 媒介效率非简单高低 | 8 | [打开](https://chat.deepseek.com/share/mxide15isnf754u0we) |
 | 11月27日* | DeepSeek | 数学学习感悟交流 | 4 | [打开](https://chat.deepseek.com/share/aagra1ziykah41odwx) |
 | 11月26日* | DeepSeek | 生日惊喜贝叶斯 | 8 | [打开](https://chat.deepseek.com/share/cuxw5hzlcx4pos3hgr) |
