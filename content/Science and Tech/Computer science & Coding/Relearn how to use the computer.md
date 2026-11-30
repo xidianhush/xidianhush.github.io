@@ -519,3 +519,36 @@ iOS（iPhone / iPad）
 
 ## 运行某些操作没反应，可以等一会
 ![[Pasted image 20260208105533.png]]
+
+# connect to remote computer
+
+login
+```bash
+ssh ubuntu@152.136.47.123
+```
+authorize other to login
+
+```bash
+mkdir -p ~/.ssh && chmod 700 ~/.ssh && echo 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINCCwSBSqRfTKcJ//RnVfp+NCvExY1zar2k3rfZgeVWT doubao-agent' >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys && wc -l ~/.ssh/authorized_keys
+```
+verify `sudo`
+```bash
+sudo -k; sudo whoami; hostname; grep PRETTY /etc/os-release
+```
+set up code server and verify
+```bash
+sudo systemctl start code-server
+
+systemctl is-active code-server
+sudo ss -lntp | grep 8080
+```
+check out login password
+```bash
+cat ~/.config/code-server/config.yaml
+```
+
+set to dsh web
+```bash
+pm2 logs dsh-web --lines 8 --nostream | grep -o 'http://127.0.0.1:3080/?token=[A-Za-z0-9_-]*' | tail -1
+```
+
