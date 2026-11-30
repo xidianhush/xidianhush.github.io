@@ -1,5 +1,14 @@
 
 
+Let's look at the probability from the point of view of Bayes theorem 
+and from its point of view the probability
+is described as a distribution, 
+and we use a function to describe the distribution 
+and it means that the probability is a 
+Dependent variant one to one corresponds to 
+another independent variant
+
+
 
 # 贝叶斯(后面还要重新归档分类，修改)
 
