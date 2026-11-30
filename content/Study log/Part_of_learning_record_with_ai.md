@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-11-29 09:06（北京时间）
+> 最后更新：2026-11-30 09:08（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -8,6 +8,7 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
+| 11月29日* | DeepSeek | SSH不能替代HTTPS | 3 | [打开](https://chat.deepseek.com/share/cxseqhz6pp0o27cq4h) |
 | 11月29日* | DeepSeek | 符号工作易替代辨析 | 1 | [打开](https://chat.deepseek.com/share/4f48ba8soysex062yq) |
 | 11月28日* | DeepSeek | 电路物理感悟讨论 | 3 | [打开](https://chat.deepseek.com/share/xobkxy7qfhkjptnbzu) |
 | 11月28日* | DeepSeek | 电压电流本质探秘 | 10 | [打开](https://chat.deepseek.com/share/wzg8su1orm2z24dw03) |

@@ -125,9 +125,17 @@ https://bbs.eetop.cn/thread-974656-1-1.html
 
 ![[Pasted image 20260823093245.png]]
 
-# 版本管理
+# Version Management
 
 # AI Assist
+
+## Open and Reopen `virtuoso-bridge-lite`
+
+1. Boot the VM and open Virtuoso on the project.
+2. Double-click `start-bridge.bat` (or: `cd D:\IC_tools\virtuoso-bridge-lite`, activate `.venv`, run `virtuoso-bridge start`).
+3. `virtuoso-bridge status`.
+    - **daemon OK** → just use it.
+    - **daemon not reachable** (Virtuoso was restarted) → re-paste the CIW load line into the idle CIW, then `status` again: `load("/tmp/virtuoso_bridge_userhush/29144/virtuoso_bridge/virtuoso_setup.il")`
 
 ## SSH 免密配置复盘（Windows ⇋ EDA 虚拟机）
 
