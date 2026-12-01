@@ -184,3 +184,23 @@ virtuoso-bridge eval "ddGetLibList()~>name"  # 期望含 ccia_lib / smic18mmrf
 ```
 
 %% 注意：此外链指向固定目录 `D:\Documents\ChatGPT\Linux learning (using CentOS 7)\`（比豆包会话目录耐久），即本会话的完整安装/交接记录；若移动该文件请更新此链接。 %%
+
+```
+[userhush@eda psf]$ ll
+total 564
+-rw-rw-r--. 1 userhush userhush    367 Nov 30 05:44 artistLogFile
+-rw-rw-r--. 1 userhush userhush 290880 Nov 30 05:44 dc.dc
+-rw-rw-r--. 1 userhush userhush  12883 Nov 30 05:44 designParamVals.info
+-rw-rw-r--. 1 userhush userhush  20292 Nov 30 05:44 element.info
+-rw-rw-r--. 1 userhush userhush   1395 Nov 30 05:48 logFile
+-rw-rw-r--. 1 userhush userhush  66336 Nov 30 05:44 modelParameter.info
+-rw-rw-r--. 1 userhush userhush   2472 Nov 30 05:44 outputParameter.info
+-rw-rw-r--. 1 userhush userhush   5813 Nov 30 05:44 primitives.info.primitives
+-rw-rw-r--. 1 userhush userhush    497 Nov 30 05:44 runObjFile
+-rw-rw-r--. 1 userhush userhush    206 Nov 30 05:44 simRunData
+-rw-rw-r--. 1 userhush userhush 135521 Nov 30 05:48 spectre.out
+-rw-rw-r--. 1 userhush userhush   2073 Nov 30 05:44 subckts.info.subckts
+-rw-rw-r--. 1 userhush userhush    220 Nov 30 05:44 variables_file
+
+```
+
