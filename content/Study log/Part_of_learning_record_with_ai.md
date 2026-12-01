@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-11-30 09:08（北京时间）
+> 最后更新：2026-12-01 09:06（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -8,6 +8,10 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
+| 11月30日* | DeepSeek | 赛博永生知识代理 | 2 | [打开](https://chat.deepseek.com/share/15wdngw1styide1dkd) |
+| 11月30日* | DeepSeek | 忙与产出的杠杆差异 | 1 | [打开](https://chat.deepseek.com/share/cdfygi5ez4i5jx5e8a) |
+| 11月30日* | DeepSeek | 媒介效率非简单高低+云主机开发教学框架 | 15 | [打开](https://chat.deepseek.com/share/8fygfpkrpiftnksarv) |
+| 11月30日* | DeepSeek | Projects目录开发规范 | 5 | [打开](https://chat.deepseek.com/share/ied7q3q5rjrd7ah4qb) |
 | 11月29日* | DeepSeek | SSH不能替代HTTPS | 3 | [打开](https://chat.deepseek.com/share/cxseqhz6pp0o27cq4h) |
 | 11月29日* | DeepSeek | 符号工作易替代辨析 | 1 | [打开](https://chat.deepseek.com/share/4f48ba8soysex062yq) |
 | 11月28日* | DeepSeek | 电路物理感悟讨论 | 3 | [打开](https://chat.deepseek.com/share/xobkxy7qfhkjptnbzu) |
