@@ -426,6 +426,8 @@ $|u_{\text{DS}}|$ 增大时，<mark style="background: #BBFABBA6;">电压的增�
 ### Low-frequency , small-signal , linearized equivalent model for MOSFET
 
 
+
+
 now we got <svg style="width:2.2em;height:1.4em;vertical-align:-0.3em" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1.6" fill="none">
   <line x1="10" y1="20" x2="20" y2="20"/>
   <line x1="20" y1="10" x2="20" y2="30"/>
@@ -454,6 +456,27 @@ to approximately simulate the electrical effect of<svg style="width:2.2em;height
   <polygon points="42,28 47,26 47,30" fill="currentColor"/>
 </svg>
 at least , under the low-freq circumstance
+
+#### Important physical quantity in our modeling
+
+what i want to expressed is that
+the $I_D-v_{GS}$ and $I_D-v_{DS}$ curve in `ADE L` simulation is not first-order approximation , 
+it is a version that strives to be as accurate as possible.
+
+but these physical quantity ($g_m=\frac{\partial I_D}{\partial v_{GS}},\quad g_{ds}=\frac{\partial I_D}{\partial v_{DS}},\quad g_{mb}=\frac{\partial I_D}{\partial v_{BS}}$) themselves 
+are defined in first-order derivative ，
+so $g_m$ , $g_{ds}$ , $g_{mb}$ are first order used to analyze small signal situation near different DC OP
+in hand-write analysis , we can use letters to precisely express those first-order quality 
+
+but the numbers we got from the simulator are approximation physical quantity 
+$g_{?}=\Delta I_D/\Delta v_{?}$
+
+the simulator extract these first order approximation physical quantity $g_{?}=\Delta I_D/\Delta V_{?}$ 
+from the  I_D-v_{GS} and I_D-v_{DS} curve at different DC operating point
+
+I target these threeg_m , g_{ds} , g_{mb}  parameters ， not others , other can be have higher order
+
+#### Modeling process
   
 However, 
 we cannot draw several devices to simulate an NMOS without justification.
