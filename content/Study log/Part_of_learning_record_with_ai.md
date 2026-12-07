@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-12-02 09:05（北京时间）
+> 最后更新：2026-12-07 09:08（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -8,6 +8,15 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
+| 12月6日* | DeepSeek | 矩阵推导拆解 | 2 | [打开](https://chat.deepseek.com/share/ekxnie3l05dcdhyt5j) |
+| 12月5日* | DeepSeek | 局部最优非全局最优 | 10 | [打开](https://chat.deepseek.com/share/rpauhckvx8sqinvo12) |
+| 12月5日* | DeepSeek | 校园网卡顿环节分析 | 1 | [打开](https://chat.deepseek.com/share/qb3eboz8byiml4jswo) |
+| 12月5日* | DeepSeek | 六轮爬楼梯全地形车 | 7 | [打开](https://chat.deepseek.com/share/n9yzaelfhbdmtmz4f2) |
+| 12月5日* | DeepSeek | 机械原理DIY发射模型 | 3 | [打开](https://chat.deepseek.com/share/twqpcw87ge87gabt75) |
+| 12月5日* | DeepSeek | 实例概念辨析 | 1 | [打开](https://chat.deepseek.com/share/k57elvfrvtmpq5q23x) |
+| 12月4日* | DeepSeek | Grok底层重写C++ | 3 | [打开](https://chat.deepseek.com/share/fztw4ruvbmfgafwc1p) |
+| 12月3日* | DeepSeek | 工业界早已自动化测试 | 4 | [打开](https://chat.deepseek.com/share/n0x6aekbfj9stjzfeg) |
+| 12月3日* | DeepSeek | N型MOSFET本征增益 | 2 | [打开](https://chat.deepseek.com/share/258bynjk3281ktsu6i) |
 | 12月1日* | DeepSeek | 不定积分工科必要性 | 1 | [打开](https://chat.deepseek.com/share/lafm6ovnmqe1nkdpq5) |
 
 ### 2026年11月
