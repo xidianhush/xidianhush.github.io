@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-12-07 09:08（北京时间）
+> 最后更新：2026-12-08 09:12（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -8,6 +8,7 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
+| 12月7日* | DeepSeek | 测试设备溯源链 | 1 | [打开](https://chat.deepseek.com/share/l4h055fx79rbimunuk) |
 | 12月6日* | DeepSeek | 矩阵推导拆解 | 2 | [打开](https://chat.deepseek.com/share/ekxnie3l05dcdhyt5j) |
 | 12月5日* | DeepSeek | 局部最优非全局最优 | 10 | [打开](https://chat.deepseek.com/share/rpauhckvx8sqinvo12) |
 | 12月5日* | DeepSeek | 校园网卡顿环节分析 | 1 | [打开](https://chat.deepseek.com/share/qb3eboz8byiml4jswo) |
