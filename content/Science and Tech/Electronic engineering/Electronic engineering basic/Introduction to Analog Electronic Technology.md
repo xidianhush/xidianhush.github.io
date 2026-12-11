@@ -1,5 +1,5 @@
 
-# 4 常用半导体器件原理及其特性
+# 4 Principles and Characteristics of Common Semiconductor Devices
 ## 4.1 半导体物理基础
 ## 4.2 PN结
 ### 4.2.1 PN结的形成
@@ -751,9 +751,9 @@ The specific superposition of linear circuit below
 
 
 
-# 7 放大器的频率响应
+# 7 Frequency Response of Amplifier
 
-## 7.1 频率特性与频率失真的概念
+## 7.1 Concepts of frequency characteristics and frequency distortion
 1. 非线性失真（频率分量的输入输出已经不满足线性关系，冒出了几波的谐波分量）
 	+ 原因：非线性元件存在
 2. 线性失真（每个频率分量的输入输出还满足线性关系，但是他们叠加在一起就不对了）
