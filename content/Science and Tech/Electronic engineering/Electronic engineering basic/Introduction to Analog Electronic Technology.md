@@ -1,8 +1,8 @@
 
 # 4 Principles and Characteristics of Common Semiconductor Devices
-## 4.1 半导体物理基础
-## 4.2 PN结
-### 4.2.1 PN结的形成
+## 4.1 Basics of semiconductor pyhiscs
+## 4.2 P-N junction
+### 4.2.1 The form of PN junction
 #### 同等掺杂
 
 浓度差
@@ -409,7 +409,7 @@ $|u_{\text{DS}}|$ 增大时，<mark style="background: #BBFABBA6;">电压的增�
 如果你感兴趣，我还可以讲一下在量子隧穿效应中，电子**即使能量不足也可能通过势垒**，这和耗尽层势垒的经典行为又不一样。是否要展开？
 
 ## 4.5.2 Metal-Oxide-Semiconductor Field-Effect Transistor, MOSFET
-### 增强型和耗尽型MOSFET
+### Enhanced and depleted MOSFET
 
 + 增强型：增强型MOSFET天生无导电沟道，需通过施加正向栅源电压（VGS），“增强”沟道内的载流子（电子/空穴）浓度，从而形成导电沟道让电流通过。
 + 耗尽型：耗尽型MOSFET天生有导电沟道，施加反向栅源电压（VGS）时，会“耗尽”沟道内的载流子，使沟道变窄甚至消失，最终关断电流。
