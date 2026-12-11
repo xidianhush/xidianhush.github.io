@@ -3,7 +3,7 @@
 ## 4.1 Basics of semiconductor pyhiscs
 ## 4.2 P-N junction
 ### 4.2.1 The form of PN junction
-#### 同等掺杂
+#### equal doping
 
 浓度差
 多子扩散(本质是N区电子去到P区)，P区显负电性，N区显正电性）->内建电场
