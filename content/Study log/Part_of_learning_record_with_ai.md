@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-12-08 09:12（北京时间）
+> 最后更新：2026-12-13 09:07（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -8,6 +8,16 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
+| 12月13日* | DeepSeek | 高维搜索非必然更快 | 2 | [打开](https://chat.deepseek.com/share/4yhplvtbj1nevfnhbh) |
+| 12月12日* | DeepSeek | 底层理解按需下钻 | 2 | [打开](https://chat.deepseek.com/share/g66ly5ol4fe6g1hsjd) |
+| 12月11日* | DeepSeek | 卡马克平方根倒数算法 | 3 | [打开](https://chat.deepseek.com/share/v5ne5d43sup7dd41ym) |
+| 12月11日* | DeepSeek | 大疆无人机用RTOS | 2 | [打开](https://chat.deepseek.com/share/o8cvytq4aarjhs43gs) |
+| 12月10日* | DeepSeek | AI造无人机可行性 | 2 | [打开](https://chat.deepseek.com/share/7hdykftgvhmmqyy5x1) |
+| 12月10日* | DeepSeek | 精确线搜索步长推导 | 2 | [打开](https://chat.deepseek.com/share/us7xzfi01st70ftn07) |
+| 12月10日* | DeepSeek | 凸函数与牛顿方向解答 | 1 | [打开](https://chat.deepseek.com/share/8v2vpahus2cvr0ok15) |
+| 12月10日* | DeepSeek | 拉格朗日方程与电路 | 2 | [打开](https://chat.deepseek.com/share/944dftvdvrwfrs982e) |
+| 12月9日* | DeepSeek | 查看笔记MOSFET小信号 | 2 | [打开](https://chat.deepseek.com/share/ai7ynh3nxrs4yu890l) |
+| 12月8日* | DeepSeek | 难在未知与不可控 | 11 | [打开](https://chat.deepseek.com/share/5ojju5baxp1yh49cde) |
 | 12月7日* | DeepSeek | 测试设备溯源链 | 1 | [打开](https://chat.deepseek.com/share/l4h055fx79rbimunuk) |
 | 12月6日* | DeepSeek | 矩阵推导拆解 | 2 | [打开](https://chat.deepseek.com/share/ekxnie3l05dcdhyt5j) |
 | 12月5日* | DeepSeek | 局部最优非全局最优 | 10 | [打开](https://chat.deepseek.com/share/rpauhckvx8sqinvo12) |
@@ -170,10 +180,10 @@
 | 9月上中旬* | DeepSeek | PMOS小信号符号纠正 | 3 | [打开](https://chat.deepseek.com/share/dgzvd9agk2o2kab81k) |
 | 9月上中旬* | DeepSeek | 强反型弱反型公式对比 | 1 | [打开](https://chat.deepseek.com/share/st4xrgifwo737nm62j) |
 | 9月7日 | DeepSeek | 单边双边变换对比 | 5 | [打开](https://chat.deepseek.com/share/ic9ve793nrslsw0at2) |
-| 9月5日 | Kimi | 单边拉普拉斯与上电 | -  | [打开](https://www.kimi.com/chat/1a019e25-6832-85d4-8000-09d5607e2884) |
-| 9月5日 | Kimi | 人脸投影与二维感知 | -  | [打开](https://www.kimi.com/chat/19ff3d6d-7fd2-86a2-8000-09d5ee70ae3c) |
-| 9月4日 | Kimi | 熵图与语义解释 | -  | [打开](https://www.kimi.com/chat/1a064d1e-45d2-8003-8000-09d50d633046) |
-| 9月3日 | Kimi | 概率论古典概型复习 | -  | [打开](https://www.kimi.com/chat/1a05febb-17a2-81e4-8000-09d52e7512fa) |
+| 9月5日 | Kimi | 单边拉普拉斯与上电 | -  | [打开](https://www.kimi.com/share/1a26cf49-7002-8bd9-8000-00003c6af6a4) |
+| 9月5日 | Kimi | 人脸投影与二维感知 | -  | [打开](https://www.kimi.com/share/1a26cf4d-e182-8777-8000-00007ba59f83) |
+| 9月4日 | Kimi | 熵图与语义解释 | -  | [打开](https://www.kimi.com/share/1a26cf51-48f2-8a5b-8000-0000b6d288af) |
+| 9月3日 | Kimi | 概率论古典概型复习 | -  | [打开](https://www.kimi.com/share/1a26cf54-a592-8375-8000-000086a17976) |
 | 9月1日 | Kimi | 若当拉普拉斯图傅变 | -  | [打开](https://www.kimi.com/share/1a1e1e65-ee52-84ad-8000-0000c3859dd1) |
 | 9月1-7日* | DeepSeek | 傅里叶拉普拉斯瞬态响应 | 12 | [打开](https://chat.deepseek.com/share/qu1vpi2pa861r5nm3w) |
 | 9月1-7日* | DeepSeek | 输入性CCIA论文解读4 | 9 | [打开](https://chat.deepseek.com/share/4o32kdhskhid0ijf5c) |
@@ -216,11 +226,11 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
-| 8月31日 | Kimi | 信息量测度探讨 | -  | [打开](https://www.kimi.com/chat/1a055cbc-ef42-80fd-8000-09d5b15d3719) |
-| 8月29日 | Kimi | 列向量共面 | -  | [打开](https://www.kimi.com/chat/1a04d721-6172-88b2-8000-09d5b3fa5c00) |
-| 8月28日 | Kimi | 模拟IC公式解析 | -  | [打开](https://www.kimi.com/chat/1a047fd9-5752-86af-8000-09d583e768e4) |
-| 8月28日 | Kimi | 知乎文章阅读请求 | -  | [打开](https://www.kimi.com/chat/1a047f5b-b4d2-88a0-8000-09d5858f0074) |
-| 8月28日 | Kimi | 知乎文章提问 | -  | [打开](https://www.kimi.com/chat/1a047f5a-8682-8906-8000-09d50344ca13) |
+| 8月31日 | Kimi | 信息量测度探讨 | -  | [打开](https://www.kimi.com/share/1a26cf58-3de2-82a4-8000-000013e5580b) |
+| 8月29日 | Kimi | 列向量共面 | -  | [打开](https://www.kimi.com/share/1a26cf5b-a242-8426-8000-00001f2a6b45) |
+| 8月28日 | Kimi | 模拟IC公式解析 | -  | [打开](https://www.kimi.com/share/1a26cf5e-dfd2-8b1c-8000-00000dbb826d) |
+| 8月28日 | Kimi | 知乎文章阅读请求 | -  | [打开](https://www.kimi.com/share/1a26cf62-3492-84ef-8000-00004ecea596) |
+| 8月28日 | Kimi | 知乎文章提问 | -  | [打开](https://www.kimi.com/share/1a26cf30-fb72-80f2-8000-0000d954bf42) |
 | 8月28日 | Kimi | 导师研究方向应用场景 | -  | [打开](https://www.kimi.com/chat/1a0463a2-4ec2-8728-8000-09d5cfa49306) |
 | 8月28日 | Kimi | 武侯祠海报配色 | -  | [打开](https://www.kimi.com/chat/1a04606c-f152-89fa-8000-09d596b598cc) |
 | 8月26日 | Kimi | what is ai infra | -  | [打开](https://www.kimi.com/chat/1a03b881-2a62-889c-8000-09d555117f6f) |
