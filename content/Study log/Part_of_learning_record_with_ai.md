@@ -239,7 +239,7 @@
 | 8月22日 | Kimi | cpp缺失导致Spectre错误 | -  | [打开](https://www.kimi.com/share/1a2721dc-d112-812d-8000-00007b875593) |
 | 8月21日 | Kimi | 网络协议端口概念 | -  | [打开](https://www.kimi.com/share/1a2721e0-0cb2-8ae8-8000-00008aa43dd4) |
 | 8月19日 | Kimi | 链表内存存储详解 | -  | [打开](https://www.kimi.com/share/1a2721e3-97a2-8951-8000-000069e3f391) |
-| 8月19日 | Kimi | 以太网与无线区别 | -  | [打开](https://www.kimi.com/chat/1a004388-9f72-8686-8000-09d5011d196e) |
+| 8月19日 | Kimi | 以太网与无线区别 | -  | [打开](https://www.kimi.com/share/1a14c8cc-66e2-8bb9-8000-0000d03ffc46) |
 | 8月18日 | Kimi | 股票风险收益分担 | -  | [打开](https://www.kimi.com/share/1a2721e6-f6a2-80ee-8000-00003b891937) |
 | 8月18日 | Kimi | Loops and Recursion Explained | -  | [打开](https://www.kimi.com/share/1a2721ea-7092-864d-8000-0000d9bf0f1a) |
 | 8月14日 | Kimi | git config缺 | -  | [打开](https://www.kimi.com/share/1a2721ed-b0c2-8a32-8000-0000a630e6d8) |
@@ -259,11 +259,11 @@
 | 8月8日 | Kimi | 共模反馈电路 | -  | [打开](https://www.kimi.com/share/1a272238-7d32-8155-8000-0000baf43933) |
 | 8月7日 | Kimi | 傅里叶笔记PPT | -  | [打开](https://www.kimi.com/share/1a27223b-c452-81ad-8000-000039b2a0af) |
 | 8月7日 | Kimi | 傅里叶可视化方案 | -  | [打开](https://www.kimi.com/share/1a27223f-1662-8d61-8000-0000f543a575) |
-| 8月6日 | Kimi | 科尔与汤姆斯信息论 | -  | [打开](https://www.kimi.com/chat/19fd521f-f382-8323-8000-09d5e5e9342f) |
-| 8月5日 | Kimi | 复向量几何意义 | -  | [打开](https://www.kimi.com/chat/19fd1e86-2b62-8bf3-8000-09d5848a43a9) |
-| 8月3日 | Kimi | Flutter与Dart开源情况 | -  | [打开](https://www.kimi.com/chat/19fc62bc-fc72-8b60-8000-09d5e54b1743) |
-| 8月1日 | Kimi | 双源模型验证 | -  | [打开](https://www.kimi.com/chat/19fbb125-5bb2-82ae-8000-09d533744d53) |
-| 8月1日 | Kimi | 二端口网络参数详解 | -  | [打开](https://www.kimi.com/chat/19fbd034-1b02-8201-8000-09d57ecedd1f) |
+| 8月6日 | Kimi | 科尔与汤姆斯信息论 | -  | [打开](https://www.kimi.com/share/1a272264-0102-85fe-8000-00005f1206ed) |
+| 8月5日 | Kimi | 复向量几何意义 | -  | [打开](https://www.kimi.com/share/1a272267-60f2-81dc-8000-0000aa2c28b2) |
+| 8月3日 | Kimi | Flutter与Dart开源情况 | -  | [打开](https://www.kimi.com/share/1a2722b1-7f92-830f-8000-0000d34a3b1a) |
+| 8月1日 | Kimi | 双源模型验证 | -  | [打开](https://www.kimi.com/share/1a1423f4-61b2-88fc-8000-0000b6f9d254) |
+| 8月1日 | Kimi | 二端口网络参数详解 | -  | [打开](https://www.kimi.com/share/1a2722a0-cab2-8ab2-8000-000014032080) |
 | 8月* | DeepSeek | VS Code Git红绿含义 | 1 | [打开](https://chat.deepseek.com/share/p4q4stozl242cl88xn) |
 | 8月* | DeepSeek | Git spawn ENOENT fix | 4 | [打开](https://chat.deepseek.com/share/0jx11suwc8kuwex696) |
 | 8月* | DeepSeek | 噪声四端网络理论讲解 | 1 | [打开](https://chat.deepseek.com/share/2l0jpbht9ubfbzjphe) |
@@ -285,17 +285,17 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
-| 7月30日 | Kimi | 贝叶斯公式表 | -  | [打开](https://www.kimi.com/chat/19fa8b71-1542-89a1-8000-09d5927048b9) |
-| 7月30日 | Kimi | 人类感知与概率论 | -  | [打开](https://www.kimi.com/chat/19fac2c4-c9d2-8f6f-8000-09d567c327d0) |
-| 7月29日 | Kimi | PVT与工艺角 | -  | [打开](https://www.kimi.com/chat/19face46-f4f2-8d78-8000-09d5ddc7bb6a) |
-| 7月29日 | Kimi | 算法与芯片设计 | -  | [打开](https://www.kimi.com/chat/19fac11c-69f2-85c9-8000-09d5ea8952ca) |
-| 7月28日 | Kimi | 拉普拉斯阻抗为何 | -  | [打开](https://www.kimi.com/chat/19fa696f-1ed2-8587-8000-09d51ec0b3e2) |
-| 7月26日 | Kimi | kimi文章总结 | -  | [打开](https://www.kimi.com/chat/19f9bfb3-fe62-8644-8000-09d5f9ff12c1) |
-| 7月26日 | Kimi | Kimi文章摘要 | -  | [打开](https://www.kimi.com/chat/19f9bf39-a7b2-8619-8000-09d5ae37e94e) |
-| 7月21日 | Kimi | MOS饱和区电流源 | -  | [打开](https://www.kimi.com/chat/19f83f64-e0a2-8a21-8000-09d5fccf8468) |
-| 7月12日 | Kimi | 噪声是零输入 | -  | [打开](https://www.kimi.com/chat/19f53ff7-9cf2-8a61-8000-09d5561f93d9) |
-| 7月12日 | Kimi | 脑电信号特点 | -  | [打开](https://www.kimi.com/chat/19f53db0-b0d2-8c51-8000-09d51a8e1f92) |
-| 7月4日 | Kimi | 脑机接口先进器件 | -  | [打开](https://www.kimi.com/chat/19f2bd20-1a32-8947-8000-09d541f2b38a) |
+| 7月30日 | Kimi | 贝叶斯公式表 | -  | [打开](https://www.kimi.com/share/1a2722a5-1ae2-8a77-8000-0000d4923ade) |
+| 7月30日 | Kimi | 人类感知与概率论 | -  | [打开](https://www.kimi.com/share/1a114059-ed72-8cd5-8000-000002ebba2c) |
+| 7月29日 | Kimi | PVT与工艺角 | -  | [打开](https://www.kimi.com/share/1a272276-4e32-8761-8000-00002ad59667) |
+| 7月29日 | Kimi | 算法与芯片设计 | -  | [打开](https://www.kimi.com/share/1a272279-7102-8cd6-8000-0000ddc64304) |
+| 7月28日 | Kimi | 拉普拉斯阻抗为何 | -  | [打开](https://www.kimi.com/share/1a27227c-e3b2-8302-8000-000064f38f74) |
+| 7月26日 | Kimi | kimi文章总结 | -  | [打开](https://www.kimi.com/share/1a272280-4032-84c5-8000-00003d3d66b7) |
+| 7月26日 | Kimi | Kimi文章摘要 | -  | [打开](https://www.kimi.com/share/1a272283-9402-8074-8000-000028207806) |
+| 7月21日 | Kimi | MOS饱和区电流源 | -  | [打开](https://www.kimi.com/share/1a272286-f362-8588-8000-0000ef6c534e) |
+| 7月12日 | Kimi | 噪声是零输入 | -  | [打开](https://www.kimi.com/share/1a2722a9-3a82-8e7b-8000-0000045c6f04) |
+| 7月12日 | Kimi | 脑电信号特点 | -  | [打开](https://www.kimi.com/share/1a272290-3a42-8df7-8000-0000417d2af3) |
+| 7月4日 | Kimi | 脑机接口先进器件 | -  | [打开](https://www.kimi.com/share/1a272293-6dd2-80e7-8000-0000d522b271) |
 | 7月* | DeepSeek | 概率论决定论讨论 | 1 | [打开](https://chat.deepseek.com/share/levwmz5k6dslar9fvo) |
 | 7月* | DeepSeek | LTI特征函数线性代数类比 | 6 | [打开](https://chat.deepseek.com/share/j6p70qqfkyobitlwtd) |
 | 7月* | DeepSeek | 输入增强型CCIA论文解读1 | 6 | [打开](https://chat.deepseek.com/share/ofbeahzc8llm4rk83h) |
