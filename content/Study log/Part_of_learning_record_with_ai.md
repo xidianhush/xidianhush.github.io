@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-12-13 09:07（北京时间）
+> 最后更新：2026-12-14 09:17（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -231,34 +231,34 @@
 | 8月28日 | Kimi | 模拟IC公式解析 | -  | [打开](https://www.kimi.com/share/1a26cf5e-dfd2-8b1c-8000-00000dbb826d) |
 | 8月28日 | Kimi | 知乎文章阅读请求 | -  | [打开](https://www.kimi.com/share/1a26cf62-3492-84ef-8000-00004ecea596) |
 | 8月28日 | Kimi | 知乎文章提问 | -  | [打开](https://www.kimi.com/share/1a26cf30-fb72-80f2-8000-0000d954bf42) |
-| 8月28日 | Kimi | 导师研究方向应用场景 | -  | [打开](https://www.kimi.com/chat/1a0463a2-4ec2-8728-8000-09d5cfa49306) |
-| 8月28日 | Kimi | 武侯祠海报配色 | -  | [打开](https://www.kimi.com/chat/1a04606c-f152-89fa-8000-09d596b598cc) |
-| 8月26日 | Kimi | what is ai infra | -  | [打开](https://www.kimi.com/chat/1a03b881-2a62-889c-8000-09d555117f6f) |
-| 8月25日 | Kimi | 模拟IC设计瓶颈 | -  | [打开](https://www.kimi.com/chat/1a0389b0-6032-8f82-8000-09d579d79fb2) |
-| 8月24日 | Kimi | Big O Notation Explained | -  | [打开](https://www.kimi.com/chat/1a031948-1092-82ca-8000-09d5ff556070) |
-| 8月22日 | Kimi | cpp缺失导致Spectre错误 | -  | [打开](https://www.kimi.com/chat/1a02798f-7a02-8fef-8000-09d5512f1cad) |
-| 8月21日 | Kimi | 网络协议端口概念 | -  | [打开](https://www.kimi.com/chat/1a0231a1-7b42-8ea1-8000-09d5bcc08a00) |
-| 8月19日 | Kimi | 链表内存存储详解 | -  | [打开](https://www.kimi.com/chat/1a013bc9-8e12-88be-8000-09d59a7d8c6c) |
+| 8月28日 | Kimi | 导师研究方向应用场景 | -  | [打开](https://www.kimi.com/share/1a2721cc-0ae2-8866-8000-0000ba8a17b7) |
+| 8月28日 | Kimi | 武侯祠海报配色 | -  | [打开](https://www.kimi.com/share/1a2721cf-6b82-8495-8000-0000c4541841) |
+| 8月26日 | Kimi | what is ai infra | -  | [打开](https://www.kimi.com/share/1a2721d2-bfb2-82b2-8000-0000df373a40) |
+| 8月25日 | Kimi | 模拟IC设计瓶颈 | -  | [打开](https://www.kimi.com/share/1a2721d6-1a22-88ff-8000-0000113200fd) |
+| 8月24日 | Kimi | Big O Notation Explained | -  | [打开](https://www.kimi.com/share/1a2721d9-7f12-82f3-8000-0000870c9df5) |
+| 8月22日 | Kimi | cpp缺失导致Spectre错误 | -  | [打开](https://www.kimi.com/share/1a2721dc-d112-812d-8000-00007b875593) |
+| 8月21日 | Kimi | 网络协议端口概念 | -  | [打开](https://www.kimi.com/share/1a2721e0-0cb2-8ae8-8000-00008aa43dd4) |
+| 8月19日 | Kimi | 链表内存存储详解 | -  | [打开](https://www.kimi.com/share/1a2721e3-97a2-8951-8000-000069e3f391) |
 | 8月19日 | Kimi | 以太网与无线区别 | -  | [打开](https://www.kimi.com/chat/1a004388-9f72-8686-8000-09d5011d196e) |
-| 8月18日 | Kimi | 股票风险收益分担 | -  | [打开](https://www.kimi.com/chat/1a012f7f-8152-882f-8000-09d5c7084aca) |
-| 8月18日 | Kimi | Loops and Recursion Explained | -  | [打开](https://www.kimi.com/chat/1a012bdd-9232-8ae0-8000-09d5b1a052ff) |
-| 8月14日 | Kimi | git config缺 | -  | [打开](https://www.kimi.com/chat/19ffefef-c4f2-89e2-8000-09d58172b18e) |
-| 8月13日 | Kimi | 人类幻想被证伪 | -  | [打开](https://www.kimi.com/chat/19ff8c90-8882-87de-8000-09d5c77f7ddf) |
-| 8月13日 | Kimi | 信息论与反馈控制 | -  | [打开](https://www.kimi.com/chat/19ff897b-fdf2-8ad6-8000-09d583f41d40) |
-| 8月11日 | Kimi | 系统稳定性与ROC | -  | [打开](https://www.kimi.com/chat/19fee7ee-4ca2-8609-8000-09d56f720fcb) |
-| 8月10日 | Kimi | 余弦拉普拉斯逆 | -  | [打开](https://www.kimi.com/chat/19fea6ea-d9d2-87c7-8000-09d547d303ed) |
-| 8月10日 | Kimi | 极点几何与稳定性 | -  | [打开](https://www.kimi.com/chat/19fea57f-b0c2-85f3-8000-09d592da559d) |
-| 8月10日 | Kimi | 复变函数留数定理 | -  | [打开](https://www.kimi.com/chat/19fe9cdb-9672-8cb4-8000-09d528a1eaf7) |
-| 8月10日 | Kimi | 双边单边拉普拉斯 | -  | [打开](https://www.kimi.com/chat/19fdba63-a472-89ff-8000-09d5338b7318) |
-| 8月10日 | Kimi | 复数域极限定义推广 | -  | [打开](https://www.kimi.com/chat/19fe9193-b252-8550-8000-09d5045c61a5) |
-| 8月9日 | Kimi | 拉普拉斯变换检查 | -  | [打开](https://www.kimi.com/chat/19fe3fa3-3482-8097-8000-09d5c4ae82d4) |
-| 8月9日 | Kimi | how to fix that | -  | [打开](https://www.kimi.com/chat/19fe4188-b862-8f8c-8000-09d5b1ed52c4) |
-| 8月8日 | Kimi | 神经信号OTA设计 | -  | [打开](https://www.kimi.com/chat/19f9bd11-1622-8cc1-8000-09d58089ef90) |
-| 8月8日 | Kimi | 拉普拉斯收敛性 | -  | [打开](https://www.kimi.com/chat/19fdf5d4-8b72-817e-8000-09d5cdab4591) |
-| 8月8日 | Kimi | Git 与 C 指针 | -  | [打开](https://www.kimi.com/chat/19fdf6c8-6a22-881e-8000-09d52cac2f2d) |
-| 8月8日 | Kimi | 共模反馈电路 | -  | [打开](https://www.kimi.com/chat/19fdf212-30b2-8784-8000-09d5462bbc1a) |
-| 8月7日 | Kimi | 傅里叶笔记PPT | -  | [打开](https://www.kimi.com/chat/19fd9e13-19e2-855f-8000-09d546bd9f68) |
-| 8月7日 | Kimi | 傅里叶可视化方案 | -  | [打开](https://www.kimi.com/chat/19fd627a-c762-8707-8000-09d5d95af247) |
+| 8月18日 | Kimi | 股票风险收益分担 | -  | [打开](https://www.kimi.com/share/1a2721e6-f6a2-80ee-8000-00003b891937) |
+| 8月18日 | Kimi | Loops and Recursion Explained | -  | [打开](https://www.kimi.com/share/1a2721ea-7092-864d-8000-0000d9bf0f1a) |
+| 8月14日 | Kimi | git config缺 | -  | [打开](https://www.kimi.com/share/1a2721ed-b0c2-8a32-8000-0000a630e6d8) |
+| 8月13日 | Kimi | 人类幻想被证伪 | -  | [打开](https://www.kimi.com/share/1a2721f1-2522-88e4-8000-0000bb6002ac) |
+| 8月13日 | Kimi | 信息论与反馈控制 | -  | [打开](https://www.kimi.com/share/1a2721f4-8032-81e4-8000-0000d9e9808c) |
+| 8月11日 | Kimi | 系统稳定性与ROC | -  | [打开](https://www.kimi.com/share/1a272213-3e62-8bd9-8000-0000f6c00ebb) |
+| 8月10日 | Kimi | 余弦拉普拉斯逆 | -  | [打开](https://www.kimi.com/share/1a272216-b8a2-8e4c-8000-0000cfb6f4c6) |
+| 8月10日 | Kimi | 极点几何与稳定性 | -  | [打开](https://www.kimi.com/share/1a272219-fb12-85ed-8000-000090c82ac3) |
+| 8月10日 | Kimi | 复变函数留数定理 | -  | [打开](https://www.kimi.com/share/1a27221d-6d72-8aeb-8000-00005dd3669f) |
+| 8月10日 | Kimi | 双边单边拉普拉斯 | -  | [打开](https://www.kimi.com/share/1a272220-bd42-8342-8000-0000f1d69d00) |
+| 8月10日 | Kimi | 复数域极限定义推广 | -  | [打开](https://www.kimi.com/share/1a272224-3212-8bd6-8000-00003ea6ca7c) |
+| 8月9日 | Kimi | 拉普拉斯变换检查 | -  | [打开](https://www.kimi.com/share/1a272227-a342-8f5e-8000-000034ed1f3f) |
+| 8月9日 | Kimi | how to fix that | -  | [打开](https://www.kimi.com/share/1a27222a-da62-888e-8000-00003667f7e6) |
+| 8月8日 | Kimi | 神经信号OTA设计 | -  | [打开](https://www.kimi.com/share/1a27222e-5a52-88c9-8000-0000196f86af) |
+| 8月8日 | Kimi | 拉普拉斯收敛性 | -  | [打开](https://www.kimi.com/share/1a272231-c002-8f84-8000-00009c7708f8) |
+| 8月8日 | Kimi | Git 与 C 指针 | -  | [打开](https://www.kimi.com/share/1a272235-2bf2-8eb5-8000-0000a0598de1) |
+| 8月8日 | Kimi | 共模反馈电路 | -  | [打开](https://www.kimi.com/share/1a272238-7d32-8155-8000-0000baf43933) |
+| 8月7日 | Kimi | 傅里叶笔记PPT | -  | [打开](https://www.kimi.com/share/1a27223b-c452-81ad-8000-000039b2a0af) |
+| 8月7日 | Kimi | 傅里叶可视化方案 | -  | [打开](https://www.kimi.com/share/1a27223f-1662-8d61-8000-0000f543a575) |
 | 8月6日 | Kimi | 科尔与汤姆斯信息论 | -  | [打开](https://www.kimi.com/chat/19fd521f-f382-8323-8000-09d5e5e9342f) |
 | 8月5日 | Kimi | 复向量几何意义 | -  | [打开](https://www.kimi.com/chat/19fd1e86-2b62-8bf3-8000-09d5848a43a9) |
 | 8月3日 | Kimi | Flutter与Dart开源情况 | -  | [打开](https://www.kimi.com/chat/19fc62bc-fc72-8b60-8000-09d5e54b1743) |
