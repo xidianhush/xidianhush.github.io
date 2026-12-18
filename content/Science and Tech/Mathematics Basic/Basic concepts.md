@@ -113,7 +113,10 @@ $$
 \end{array}
 $$
 
+# Functions or Map
 
+Single number can be in put a output
+Saber vector can be in
 
 # Some mathematical methodologies
 ## abstraction
