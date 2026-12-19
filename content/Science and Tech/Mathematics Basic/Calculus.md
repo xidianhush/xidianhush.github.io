@@ -398,6 +398,13 @@ $$
 
 
 
+
+# 9 Differential Calculus for Multivariable Functions
+
+## 9.2 Partial derivative
+
+
+
 # 10 多重积分
 ## 10.2 二重积分的计算法
 
