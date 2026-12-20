@@ -19,7 +19,7 @@ $$
 \mathbf{v}=\begin{bmatrix}v_D\\ v_S\end{bmatrix}
 $$
 
-微积分里，多元函数的全微分是：
+微积分里，多元函数的全微分[[Scale Calculus#9.3 Total differential]]是：
 $$
 di_D=\frac{\partial i_D}{\partial v_D}dv_D+\frac{\partial i_D}{\partial v_S}dv_S
 $$
