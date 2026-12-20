@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-12-19 09:00（北京时间）
+> 最后更新：2026-12-20 09:00（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -8,6 +8,7 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
+| 12月19日* | DeepSeek | 测量准确性的哲学 | 3 | [打开](https://chat.deepseek.com/share/iadr3o449aiy83apeh) |
 | 12月17日* | DeepSeek | 复数增益幅相视角 | 1 | [打开](https://chat.deepseek.com/share/zfjiznp6q33bcamspz) |
 | 12月16日* | DeepSeek | 偏导数与梯度关系 | 2 | [打开](https://chat.deepseek.com/share/zak1rybayrcd9sx6s3) |
 | 12月16日* | DeepSeek | 星号非次方解释 | 3 | [打开](https://chat.deepseek.com/share/dihqxw96tdn1f3021v) |
