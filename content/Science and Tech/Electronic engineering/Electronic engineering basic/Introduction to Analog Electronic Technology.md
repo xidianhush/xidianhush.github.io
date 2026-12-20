@@ -482,7 +482,7 @@ However,
 we cannot draw several devices to simulate an NMOS without justification.
 Instead, 
 mathematical theories
-[[Calculus#3.3 泰勒公式]] & [[Calculus#2.4 隐函数及由参数方程确定的函数的导数]]
+[[Scale Calculus#3.3 泰勒公式]] & [[Scale Calculus#2.4 隐函数及由参数方程确定的函数的导数]]
 should be used 
 for modeling and constructing a approximation circuits 
 with good approximation performance.
