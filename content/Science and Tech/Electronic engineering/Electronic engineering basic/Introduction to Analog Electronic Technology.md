@@ -737,6 +737,10 @@ Q 点所对应的坐标即工作点的集电极电流和集电极电压 $I_{CQ
 Now I'm going to introduce a strong mathematical way to model the circuit with a single MOSFET, but here we need some previous mathematical knowledge
 
 The first thing we need to review is to define a function. A function can be seen as several scalar variables as input and some scalar variables as output, but it can also be seen as several vectors as input and several vectors as output
+
+Details can be seen in this link : https://chat.deepseek.com/share/uah3d197p5sci1lh74
+
+This mathematical way [[Matrix calculus]] Should be introduced?
 ### Analysis of MOSFET Common-source amplifier circuit
 
 
