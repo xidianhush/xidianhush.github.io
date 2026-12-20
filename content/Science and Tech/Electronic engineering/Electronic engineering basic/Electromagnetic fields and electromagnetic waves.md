@@ -68,7 +68,7 @@ $D=ε0​(1+χe​)E=ε0​εr​E=εE$
 
 ## 3.4 矢量磁位
 
-[[principles of computer composition]]
+
 ![[Pasted image 20250619094145.png]]
 
 ## 3.5 磁偶极子
