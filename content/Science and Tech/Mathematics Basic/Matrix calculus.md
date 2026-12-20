@@ -27,12 +27,14 @@ $$
 di_S=\frac{\partial i_S}{\partial v_D}dv_D+\frac{\partial i_S}{\partial v_S}dv_S
 $$
 
-把这两行**写成矩阵乘向量的形式**：
+把这两行**写成矩阵乘向量的形式**
+[[Linear Algebra#matrix times vector]]
+[[Linear Algebra#matrix times matrix(including composite operation)]]：
 $$
 \begin{bmatrix}di_D\\ di_S\end{bmatrix}
 =
 \begin{bmatrix}
-\dfrac{\partial i_D}{\partial v_D} & \dfrac{\partial i_D}{\partial v_S}\$$6pt]
+\dfrac{\partial i_D}{\partial v_D} & \dfrac{\partial i_D}{\partial v_S}\\
 \dfrac{\partial i_S}{\partial v_D} & \dfrac{\partial i_S}{\partial v_S}
 \end{bmatrix}
 \begin{bmatrix}dv_D\\ dv_S\end{bmatrix}
