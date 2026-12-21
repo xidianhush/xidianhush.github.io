@@ -1,31 +1,7 @@
 
 # 4 Principles and Characteristics of Common Semiconductor Devices
-## 4.1 Basics of semiconductor pyhiscs
-## 4.2 P-N junction
-### 4.2.1 The form of PN junction
-#### equal doping
 
-浓度差
-多子扩散(本质是N区电子去到P区)，P区显负电性，N区显正电性）->内建电场
-内建电场->加强少子漂移+削弱多子扩散
-动态平衡->产生==空间电荷区==(==耗尽层==)
-耗尽区如图所示：![[Pasted image 20250311110817.png]]
 
-+ 详细说明：
-	如果把通过掺杂工艺结合在一起的 P 型半导体和 N 型半导体视为一个整体
-	则该半导体中的载流子是不均匀分布的，
-	P 区空穴多，自由电子少
-	N 区则是自由电子多，空穴少。
-	载流子浓度差引起两种半导体交界面处多子的扩散运动。
-	P 区的空穴向 N 区扩散，并被自由电子复合；
-	N 区的自由电子则向 P 区扩散，并被空穴复合。
-	P 区的空穴扩散出去，剩下了受主负离子
-	而 N 区的自由电子扩散出去，剩下了施主正离子
-	于是在交界面两侧产生了由等量的受主负离子和施主正离子构成的空间电荷区。
-	空间电荷区中存在从正离子区指向负离子区的内建电场
-	该电场沿其方向积分得到内建电位差  U_B  。
-	内建电场对扩散运动起到阻挡作用。
-#### If heavy doping
 耗尽区宽度改变，如图：![[Pasted image 20250311111243.png]]
 
 ### 4.2.2 PN结的单向导电性
@@ -734,16 +710,34 @@ Q 点所对应的坐标即工作点的集电极电流和集电极电压 $I_{CQ
 ### Approximation modeling (DC circuit &  AC Small-signal) of low frequency circuit with MOSFET
 
 
-Now I'm going to introduce a strong mathematical way to model the circuit with a single MOSFET, but here we need some previous mathematical knowledge
+Now I'm going to introduce a strong mathematical way 
+to model the circuit with a single MOSFET, 
 
-The first thing we need to review is to define a function. A function can be seen as several scalar variables as input and some scalar variables as output, but it can also be seen as several vectors as input and several vectors as output
+#### Determine circuit function with whole signal
+
+definition first
+![[Pasted image 20261221192405.png]]
+procedure
+![[Pasted image 20261221192523.png]]
+![[Pasted image 20261221192552.png]]
+
+and now we got
+![[Pasted image 20261221192628.png]]
+
+we need to review is to define a function. 
+A function can be seen as several scalar variables as input and some scalar variables as output, but it can also be seen as several vectors as input and several vectors as output
 
 Details can be seen in this link :
 https://chat.deepseek.com/share/uah3d197p5sci1lh74
 
+
+#### Small signal approximation analysis by Taylor  formula 
+
+
 This mathematical way 
 [[Matrix calculus]]
-Should be introduced?
+[[Scale Calculus#9.3 Total differential]]
+
 ### Analysis of MOSFET Common-source amplifier circuit
 
 
