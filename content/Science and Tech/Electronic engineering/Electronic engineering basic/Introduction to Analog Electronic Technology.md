@@ -196,7 +196,7 @@ $$\overline{\alpha}=\frac{I_{CN}}{I_{E}}$$
 
 
 
-## Junction Field-Effect Transistor, JFET
+
 ### 构造和符号
 + 构造和符号：![[868cd2a13daa68e16d86cb5d1c905d8.jpg]]
 ### 工作原理

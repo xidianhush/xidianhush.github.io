@@ -60,7 +60,7 @@ $$
 
 learning link : https://zhuanlan.zhihu.com/p/1961328159594115605?share_code=oYOcBqX1nAW3&utm_psn=2093628168120832755
 
-
+## Junction Field-Effect Transistor, JFET
 ##### 🔷 一、n沟道 JFET 的结构和导电原理回顾
 
 结构（从上往下看）：
