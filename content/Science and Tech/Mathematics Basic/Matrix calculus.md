@@ -1,4 +1,66 @@
 
+# Use matrix and vector to represent function
+
+total derivative + matrix times matrix principle
+## definition of Jacobian matrix$$\left(\frac{\partial ij s}{\partial vk s}\right){ij} = \frac{\partial ij s}{\partial v_k s}, \quad i = 0, s, \ j = 0, P$$其中 $i = 0.5$（存疑），$i = 0, P$
+
+We want to determine the specific value of (i) (ii) function another set of scale variablesIf set of scale variables can be written as ship by several multivariate scale function
+
+If we represent these represent relation ship by matrix vector function in this case, we these relationship by by matrix put convenience.we can also e prese in example J by is scale multivariate functions we can write the relationship between is a we can to:- ti: to:- ship by single matrix vector function
+
+two exp
+
+1 linear part (恰好可以写成线性矩阵乘法的形式)
+2 unlinear part
+
+# Use matrix and vector to represent derivative
+
+repesent by scale multivariate functions: $y_i = f_i(x_1, x_2 \cdots x_n)$
+
+we can represent its differential by several scale multivariate functions 
+through [[Scale Calculus#9.3 Total differential]]
+
+$$dy_i = \frac{\partial f_i}{\partial x_1}dx_1 + \frac{\partial f_i}{\partial x_2}dx_2 + \cdots \frac{\partial f_i}{\partial x_n}dx_n$$
+
+(Suprisingly , first-order derivative can be written in linear form!)
+
+So we can also we represent differential by single matrix vector function
+
+$$
+\begin{bmatrix}
+dy_1 \\
+\vdots \\
+dy_m
+\end{bmatrix}
+=
+\begin{bmatrix}
+\frac{\partial f_1}{\partial x_1} & \frac{\partial f_1}{\partial x_2} & \cdots & \frac{\partial f_1}{\partial x_n} \\
+\frac{\partial f_m}{\partial x_1} & \frac{\partial f_m}{\partial x_2} & \cdots & \frac{\partial f_m}{\partial x_n}
+\end{bmatrix}
+\begin{bmatrix}
+dx_1 \\
+\vdots \\
+dx_n
+\end{bmatrix}
+$$
+
+and we define the 
+$$
+\begin{bmatrix}
+\frac{\partial f_1}{\partial x_1} & \frac{\partial f_1}{\partial x_2} & \cdots & \frac{\partial f_1}{\partial x_n} \\
+\frac{\partial f_m}{\partial x_1} & \frac{\partial f_m}{\partial x_2} & \cdots & \frac{\partial f_m}{\partial x_n}
+\end{bmatrix}
+$$ as Jacob matrix, also can written in [???]
+
+The elements in Jacob matrix satisfy this :
+$\left( \frac{ \partial \mathbf{y}}{ \partial \mathbf{x}} \right)_{ij} = \frac{\partial y_{i}}{\partial x_{j}}$
+
+$y_i$ can be written in multivariate scale function with $x_j$
+
+
+# Some other thing
+
+
 你问到点子上了：**那 4 个标量偏导数拼成一个 $2\times 2$ 矩阵，绝对不是巧合，而是有一套明确的运算规则。** 这套规则通常叫**矩阵微积分（Matrix Calculus）**，或者向量微积分里的**雅可比矩阵（Jacobian Matrix）**定义。本科把微积分和线性代数分开教，确实经常漏掉这座桥。
 
 下面我专门给你补这座桥。
