@@ -1,9 +1,9 @@
 
+# Use matrix and vector to represent function
+
 A set of scale variables can be written as a scale function of another set of scale variables
 
 In this case, we can represent this correspondence relationship by several multivariate scale functions
-
-  
 
 Just like this
 
@@ -17,8 +17,6 @@ $$
 
 But for convenience, we can also represent this relationship by a single matrix-vector function
 
-  
-
 just like
 
   
@@ -29,12 +27,9 @@ $$
 
 $$
 
+### For example
   
-  
-
-## For example
-
-### Simple linear example
+#### Simple linear example
 
 We can write the relationship between $i_D$ , $i_S$ & $v_D$ $v_S$
 
@@ -59,7 +54,8 @@ $$
 $$
 
   
-### Unlinear example
+#### Unlinear example
+
 For another nonlinear situation
 
 We can use the combination of of linear function and linear part
@@ -83,7 +79,7 @@ $$
 \mathbf{i}_{UL} : \begin{bmatrix} v_D \\ v_S \end{bmatrix} \rightarrow \begin{bmatrix} i_{DUL} \\ i_{SUL} \end{bmatrix} : \begin{bmatrix} i_{DUL} \\ i_{SUL} \end{bmatrix} =   \begin{bmatrix} 1 \\ -1 \end{bmatrix} f \left( \begin{bmatrix} 0 & -1 \\ 1 & -1 \\ 0 & -1 \end{bmatrix} \begin{bmatrix} v_D \\ v_S \end{bmatrix} + \begin{bmatrix} V_G \\ 0V \\ 0V \end{bmatrix} \right)
 
 $$
-# Use matrix and vector to represent function
+
 
 total derivative + matrix times matrix principle
 ## definition of Jacobian matrix$$\left(\frac{\partial ij s}{\partial vk s}\right){ij} = \frac{\partial ij s}{\partial v_k s}, \quad i = 0, s, \ j = 0, P$$其中 $i = 0.5$（存疑），$i = 0, P$
