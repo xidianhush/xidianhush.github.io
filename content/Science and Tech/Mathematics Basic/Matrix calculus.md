@@ -1,4 +1,4 @@
-
+ 
 A set of scale variables can be written as a scale function of another set of scale variables
 In this case, we can represent this correspondence relationship by several multivariate scale functions
   
