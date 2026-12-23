@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-12-21 09:04（北京时间）
+> 最后更新：2026-12-23 09:18（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -26,7 +26,7 @@
 | 12月9日* | DeepSeek | 查看笔记MOSFET小信号 | 2 | [打开](https://chat.deepseek.com/share/ai7ynh3nxrs4yu890l) |
 | 12月8日* | DeepSeek | 难在未知与不可控 | 11 | [打开](https://chat.deepseek.com/share/5ojju5baxp1yh49cde) |
 | 12月7日* | DeepSeek | 测试设备溯源链 | 1 | [打开](https://chat.deepseek.com/share/l4h055fx79rbimunuk) |
-| 12月6日* | DeepSeek | 矩阵推导拆解 | 2 | [打开](https://chat.deepseek.com/share/ekxnie3l05dcdhyt5j) |
+| 12月6日* | DeepSeek | 矩阵推导拆解 | 25 | [打开](https://chat.deepseek.com/share/csm5ho5086due1fey0) |
 | 12月5日* | DeepSeek | 局部最优非全局最优 | 10 | [打开](https://chat.deepseek.com/share/rpauhckvx8sqinvo12) |
 | 12月5日* | DeepSeek | 校园网卡顿环节分析 | 1 | [打开](https://chat.deepseek.com/share/qb3eboz8byiml4jswo) |
 | 12月5日* | DeepSeek | 六轮爬楼梯全地形车 | 7 | [打开](https://chat.deepseek.com/share/n9yzaelfhbdmtmz4f2) |
@@ -128,14 +128,14 @@
 | 10月8日* | DeepSeek | 链接内容无法查看 | 9  | [打开](https://chat.deepseek.com/share/nsfrylh5nzqh9ha1qa) |
 | 10月7日* | DeepSeek | 矩阵对角化学习指导 | 1  | [打开](https://chat.deepseek.com/share/ac20fmp65w89ohrm26) |
 | 10月7日* | DeepSeek | 链接内容已读 | 3  | [打开](https://chat.deepseek.com/share/tf5hsw11m7rneje6q1) |
-| 10月5日 | Kimi | 人类感知与概率论 | -  | [打开](https://www.kimi.com/share/1a114059-ed72-8cd5-8000-000002ebba2c) |
-| 10月上旬* | DeepSeek | 复数内积的投影意义 | -  | [打开](https://chat.deepseek.com/share/lp23ihjp23jimtqmxz) |
-| 10月上旬* | DeepSeek | 逆矩阵量纲分析 | -  | [打开](https://chat.deepseek.com/share/lu2qv4odhto8i9unjz) |
-| 10月上旬* | DeepSeek | 非正交基点积求系数 | -  | [打开](https://chat.deepseek.com/share/63lb3ivroovqorgr3o) |
-| 10月上旬* | DeepSeek | 概率与统计学派 | -  | [打开](https://chat.deepseek.com/share/2lhl6617orutd4n9nz) |
-| 10月上旬* | DeepSeek | 高维数系结构 | -  | [打开](https://chat.deepseek.com/share/0ps45fx6ssx7qftatw) |
-| 10月上旬* | DeepSeek | 物理公式像代码封装 | -  | [打开](https://chat.deepseek.com/share/ow2iuavqx55lakhobf) |
-| 10月上旬* | DeepSeek | QED理解麦克斯韦方程 | -  | [打开](https://chat.deepseek.com/share/808cf8rp3x8m9a9r3l) |
+| 10月5日 | Kimi | 人类感知与概率论 | 20  | [打开](https://www.kimi.com/share/1a114059-ed72-8cd5-8000-000002ebba2c) |
+| 10月上旬* | DeepSeek | 复数内积的投影意义 | 2  | [打开](https://chat.deepseek.com/share/lp23ihjp23jimtqmxz) |
+| 10月上旬* | DeepSeek | 逆矩阵量纲分析 | 6  | [打开](https://chat.deepseek.com/share/lu2qv4odhto8i9unjz) |
+| 10月上旬* | DeepSeek | 非正交基点积求系数 | 9  | [打开](https://chat.deepseek.com/share/63lb3ivroovqorgr3o) |
+| 10月上旬* | DeepSeek | 概率与统计学派 | 13  | [打开](https://chat.deepseek.com/share/2lhl6617orutd4n9nz) |
+| 10月上旬* | DeepSeek | 高维数系结构 | 4  | [打开](https://chat.deepseek.com/share/0ps45fx6ssx7qftatw) |
+| 10月上旬* | DeepSeek | 物理公式像代码封装 | 3  | [打开](https://chat.deepseek.com/share/ow2iuavqx55lakhobf) |
+| 10月上旬* | DeepSeek | QED理解麦克斯韦方程 | 1  | [打开](https://chat.deepseek.com/share/808cf8rp3x8m9a9r3l) |
 | 10月10日 | Kimi Code | 知识图谱插件开发 | - | - |
 | 10月10日 | Kimi Code | 知识图谱文字层级改进 | - | - |
 | 10月12日 | Kimi Code | Obsidian vault结构梳理 | - | - |
@@ -148,32 +148,32 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
-| 9月30日* | DeepSeek | 离散数学对CS作用 | -  | [打开](https://chat.deepseek.com/share/frurowk5yvq4t95gm2) |
-| 9月30日* | DeepSeek | 傅里叶变换与投影关系 | -  | [打开](https://chat.deepseek.com/share/r91kynuqlvxf2cgvkx) |
-| 9月29日* | DeepSeek | 复指数描述波动 | -  | [打开](https://chat.deepseek.com/share/3oi88a25n2d3qctfbm) |
-| 9月下旬* | DeepSeek | 电阻本质量子输运 | -  | [打开](https://chat.deepseek.com/share/vj9qtrc01091my550w) |
-| 9月下旬* | DeepSeek | SAR ADC学习路径 | -  | [打开](https://chat.deepseek.com/share/3623nqzdf7z6rx1ebs) |
-| 9月下旬* | DeepSeek | 生物信号采集ADC论文导读 | -  | [打开](https://chat.deepseek.com/share/r1yq5q19hvrau61q7s) |
-| 9月下旬* | DeepSeek | 矩阵计算应用 | -  | [打开](https://chat.deepseek.com/share/py7br0pqj7dyz4nud6) |
-| 9月下旬* | DeepSeek | 线性代数可视化构想 | -  | [打开](https://chat.deepseek.com/share/mnpcvqic4cv43ny69p) |
-| 9月下旬* | DeepSeek | 狄拉克函数与Toeplitz矩阵 | -  | [打开](https://chat.deepseek.com/share/yq7z6z6wgv8s3n7505) |
-| 9月下旬* | DeepSeek | 薛定谔方程指数几何 | -  | [打开](https://chat.deepseek.com/share/seo4qrnv5r97r0fqd8) |
-| 9月下旬* | DeepSeek | 矩阵到离散卷积 | -  | [打开](https://chat.deepseek.com/share/9nt5059qtvz8rbgsvz) |
-| 9月下旬* | DeepSeek | 传统与LLM推荐算法对比 | -  | [打开](https://chat.deepseek.com/share/5y4dpi6w973xnmi71b) |
-| 9月下旬* | DeepSeek | 脑机接口芯片学习建议 | -  | [打开](https://chat.deepseek.com/share/whmncyu1z49lv62xlg) |
-| 9月下旬* | DeepSeek | 方阵与线性变换对应 | -  | [打开](https://chat.deepseek.com/share/wiymv1jge7qoww5vue) |
-| 9月下旬* | DeepSeek | 线性代数笔记反馈 | -  | [打开](https://chat.deepseek.com/share/xcq1xkn0fs02fznegk) |
-| 9月下旬* | DeepSeek | 数学概念分支讲解 | -  | [打开](https://chat.deepseek.com/share/6z2csg1vrtr1ngx9xu) |
-| 9月下旬* | DeepSeek | 正交向量含义举例 | -  | [打开](https://chat.deepseek.com/share/n34mjke4e5vv79dfz9) |
-| 9月22日 | DeepSeek | 斩波技术解决低频噪声 | -  | [打开](https://chat.deepseek.com/share/xwu7qvhpq1avjovy0k) |
-| 9月21日 | DeepSeek | 学习知识图论比喻 | -  | [打开](https://chat.deepseek.com/share/b6qhx750mdtr43r4hm) |
-| 9月20日 | DeepSeek | 希尔伯特与小波变换 | -  | [打开](https://chat.deepseek.com/share/siy1ci2evhxwh1ghpl) |
-| 9月20日 | DeepSeek | 香农信息论核心 | -  | [打开](https://chat.deepseek.com/share/43yu1rulbfxc1lsho0) |
-| 9月20日 | DeepSeek | FS到FT | -  | [打开](https://chat.deepseek.com/share/x9857c0rxqlphme4p5) |
-| 9月中下旬* | DeepSeek | 拉普拉斯变换多视角 | -  | [打开](https://chat.deepseek.com/share/qfqgfi22u66u8xy10n) |
-| 9月中下旬* | DeepSeek | 拉普拉斯判断系统收敛性 | -  | [打开](https://chat.deepseek.com/share/t2ptssq06nv34j1ovx) |
-| 9月中下旬* | DeepSeek | 手写公式推导 | -  | [打开](https://chat.deepseek.com/share/q9ancukp4obmj7rlt6) |
-| 9月中下旬* | DeepSeek | 拉普拉斯变换收敛域示例 | -  | [打开](https://chat.deepseek.com/share/eo2mzetl1my3i5effv) |
+| 9月30日* | DeepSeek | 离散数学对CS作用 | 1  | [打开](https://chat.deepseek.com/share/frurowk5yvq4t95gm2) |
+| 9月30日* | DeepSeek | 傅里叶变换与投影关系 | 8  | [打开](https://chat.deepseek.com/share/r91kynuqlvxf2cgvkx) |
+| 9月29日* | DeepSeek | 复指数描述波动 | 1  | [打开](https://chat.deepseek.com/share/3oi88a25n2d3qctfbm) |
+| 9月下旬* | DeepSeek | 电阻本质量子输运 | 1  | [打开](https://chat.deepseek.com/share/vj9qtrc01091my550w) |
+| 9月下旬* | DeepSeek | SAR ADC学习路径 | 1  | [打开](https://chat.deepseek.com/share/3623nqzdf7z6rx1ebs) |
+| 9月下旬* | DeepSeek | 生物信号采集ADC论文导读 | 1  | [打开](https://chat.deepseek.com/share/r1yq5q19hvrau61q7s) |
+| 9月下旬* | DeepSeek | 矩阵计算应用 | 5  | [打开](https://chat.deepseek.com/share/py7br0pqj7dyz4nud6) |
+| 9月下旬* | DeepSeek | 线性代数可视化构想 | 1  | [打开](https://chat.deepseek.com/share/mnpcvqic4cv43ny69p) |
+| 9月下旬* | DeepSeek | 狄拉克函数与Toeplitz矩阵 | 12  | [打开](https://chat.deepseek.com/share/yq7z6z6wgv8s3n7505) |
+| 9月下旬* | DeepSeek | 薛定谔方程指数几何 | 1  | [打开](https://chat.deepseek.com/share/seo4qrnv5r97r0fqd8) |
+| 9月下旬* | DeepSeek | 矩阵到离散卷积 | 3  | [打开](https://chat.deepseek.com/share/9nt5059qtvz8rbgsvz) |
+| 9月下旬* | DeepSeek | 传统与LLM推荐算法对比 | 2  | [打开](https://chat.deepseek.com/share/5y4dpi6w973xnmi71b) |
+| 9月下旬* | DeepSeek | 脑机接口芯片学习建议 | 1  | [打开](https://chat.deepseek.com/share/whmncyu1z49lv62xlg) |
+| 9月下旬* | DeepSeek | 方阵与线性变换对应 | 11  | [打开](https://chat.deepseek.com/share/wiymv1jge7qoww5vue) |
+| 9月下旬* | DeepSeek | 线性代数笔记反馈 | 2  | [打开](https://chat.deepseek.com/share/xcq1xkn0fs02fznegk) |
+| 9月下旬* | DeepSeek | 数学概念分支讲解 | 8  | [打开](https://chat.deepseek.com/share/6z2csg1vrtr1ngx9xu) |
+| 9月下旬* | DeepSeek | 正交向量含义举例 | 9  | [打开](https://chat.deepseek.com/share/n34mjke4e5vv79dfz9) |
+| 9月22日 | DeepSeek | 斩波技术解决低频噪声 | 8  | [打开](https://chat.deepseek.com/share/xwu7qvhpq1avjovy0k) |
+| 9月21日 | DeepSeek | 学习知识图论比喻 | 4  | [打开](https://chat.deepseek.com/share/b6qhx750mdtr43r4hm) |
+| 9月20日 | DeepSeek | 希尔伯特与小波变换 | 1  | [打开](https://chat.deepseek.com/share/siy1ci2evhxwh1ghpl) |
+| 9月20日 | DeepSeek | 香农信息论核心 | 7  | [打开](https://chat.deepseek.com/share/43yu1rulbfxc1lsho0) |
+| 9月20日 | DeepSeek | FS到FT | 6  | [打开](https://chat.deepseek.com/share/x9857c0rxqlphme4p5) |
+| 9月中下旬* | DeepSeek | 拉普拉斯变换多视角 | 3  | [打开](https://chat.deepseek.com/share/qfqgfi22u66u8xy10n) |
+| 9月中下旬* | DeepSeek | 拉普拉斯判断系统收敛性 | 15  | [打开](https://chat.deepseek.com/share/t2ptssq06nv34j1ovx) |
+| 9月中下旬* | DeepSeek | 手写公式推导 | 2  | [打开](https://chat.deepseek.com/share/q9ancukp4obmj7rlt6) |
+| 9月中下旬* | DeepSeek | 拉普拉斯变换收敛域示例 | 6  | [打开](https://chat.deepseek.com/share/eo2mzetl1my3i5effv) |
 | 9月上中旬* | DeepSeek | 拉普拉斯变换基信号叠加 | 15 | [打开](https://chat.deepseek.com/share/jchddab0d73kfxfnfs) |
 | 9月上中旬* | DeepSeek | 绝对收敛与条件收敛 | 3 | [打开](https://chat.deepseek.com/share/w35f7egrsj75zq1ky3) |
 | 9月上中旬* | DeepSeek | 复指数谐波可视化 | 1 | [打开](https://chat.deepseek.com/share/znlvqqkg6ngidlkkiv) |
@@ -187,11 +187,11 @@
 | 9月上中旬* | DeepSeek | PMOS小信号符号纠正 | 3 | [打开](https://chat.deepseek.com/share/dgzvd9agk2o2kab81k) |
 | 9月上中旬* | DeepSeek | 强反型弱反型公式对比 | 1 | [打开](https://chat.deepseek.com/share/st4xrgifwo737nm62j) |
 | 9月7日 | DeepSeek | 单边双边变换对比 | 5 | [打开](https://chat.deepseek.com/share/ic9ve793nrslsw0at2) |
-| 9月5日 | Kimi | 单边拉普拉斯与上电 | -  | [打开](https://www.kimi.com/share/1a26cf49-7002-8bd9-8000-00003c6af6a4) |
-| 9月5日 | Kimi | 人脸投影与二维感知 | -  | [打开](https://www.kimi.com/share/1a26cf4d-e182-8777-8000-00007ba59f83) |
-| 9月4日 | Kimi | 熵图与语义解释 | -  | [打开](https://www.kimi.com/share/1a26cf51-48f2-8a5b-8000-0000b6d288af) |
-| 9月3日 | Kimi | 概率论古典概型复习 | -  | [打开](https://www.kimi.com/share/1a26cf54-a592-8375-8000-000086a17976) |
-| 9月1日 | Kimi | 若当拉普拉斯图傅变 | -  | [打开](https://www.kimi.com/share/1a1e1e65-ee52-84ad-8000-0000c3859dd1) |
+| 9月5日 | Kimi | 单边拉普拉斯与上电 | 12  | [打开](https://www.kimi.com/share/1a26cf49-7002-8bd9-8000-00003c6af6a4) |
+| 9月5日 | Kimi | 人脸投影与二维感知 | 24  | [打开](https://www.kimi.com/share/1a26cf4d-e182-8777-8000-00007ba59f83) |
+| 9月4日 | Kimi | 熵图与语义解释 | 5  | [打开](https://www.kimi.com/share/1a26cf51-48f2-8a5b-8000-0000b6d288af) |
+| 9月3日 | Kimi | 概率论古典概型复习 | 1  | [打开](https://www.kimi.com/share/1a26cf54-a592-8375-8000-000086a17976) |
+| 9月1日 | Kimi | 若当拉普拉斯图傅变 | 2  | [打开](https://www.kimi.com/share/1a1e1e65-ee52-84ad-8000-0000c3859dd1) |
 | 9月1-7日* | DeepSeek | 傅里叶拉普拉斯瞬态响应 | 12 | [打开](https://chat.deepseek.com/share/qu1vpi2pa861r5nm3w) |
 | 9月1-7日* | DeepSeek | 输入性CCIA论文解读4 | 9 | [打开](https://chat.deepseek.com/share/4o32kdhskhid0ijf5c) |
 | 8月9日-9月7日* | DeepSeek | 人脸角度绘画辅助工具 | 2 | [打开](https://chat.deepseek.com/share/p4sqbmikf91yd3ls9y) |
@@ -233,44 +233,44 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
-| 8月31日 | Kimi | 信息量测度探讨 | -  | [打开](https://www.kimi.com/share/1a26cf58-3de2-82a4-8000-000013e5580b) |
-| 8月29日 | Kimi | 列向量共面 | -  | [打开](https://www.kimi.com/share/1a26cf5b-a242-8426-8000-00001f2a6b45) |
-| 8月28日 | Kimi | 模拟IC公式解析 | -  | [打开](https://www.kimi.com/share/1a26cf5e-dfd2-8b1c-8000-00000dbb826d) |
-| 8月28日 | Kimi | 知乎文章阅读请求 | -  | [打开](https://www.kimi.com/share/1a26cf62-3492-84ef-8000-00004ecea596) |
-| 8月28日 | Kimi | 知乎文章提问 | -  | [打开](https://www.kimi.com/share/1a26cf30-fb72-80f2-8000-0000d954bf42) |
-| 8月28日 | Kimi | 导师研究方向应用场景 | -  | [打开](https://www.kimi.com/share/1a2721cc-0ae2-8866-8000-0000ba8a17b7) |
-| 8月28日 | Kimi | 武侯祠海报配色 | -  | [打开](https://www.kimi.com/share/1a2721cf-6b82-8495-8000-0000c4541841) |
-| 8月26日 | Kimi | what is ai infra | -  | [打开](https://www.kimi.com/share/1a2721d2-bfb2-82b2-8000-0000df373a40) |
-| 8月25日 | Kimi | 模拟IC设计瓶颈 | -  | [打开](https://www.kimi.com/share/1a2721d6-1a22-88ff-8000-0000113200fd) |
-| 8月24日 | Kimi | Big O Notation Explained | -  | [打开](https://www.kimi.com/share/1a2721d9-7f12-82f3-8000-0000870c9df5) |
-| 8月22日 | Kimi | cpp缺失导致Spectre错误 | -  | [打开](https://www.kimi.com/share/1a2721dc-d112-812d-8000-00007b875593) |
-| 8月21日 | Kimi | 网络协议端口概念 | -  | [打开](https://www.kimi.com/share/1a2721e0-0cb2-8ae8-8000-00008aa43dd4) |
-| 8月19日 | Kimi | 链表内存存储详解 | -  | [打开](https://www.kimi.com/share/1a2721e3-97a2-8951-8000-000069e3f391) |
-| 8月19日 | Kimi | 以太网与无线区别 | -  | [打开](https://www.kimi.com/share/1a14c8cc-66e2-8bb9-8000-0000d03ffc46) |
-| 8月18日 | Kimi | 股票风险收益分担 | -  | [打开](https://www.kimi.com/share/1a2721e6-f6a2-80ee-8000-00003b891937) |
-| 8月18日 | Kimi | Loops and Recursion Explained | -  | [打开](https://www.kimi.com/share/1a2721ea-7092-864d-8000-0000d9bf0f1a) |
-| 8月14日 | Kimi | git config缺 | -  | [打开](https://www.kimi.com/share/1a2721ed-b0c2-8a32-8000-0000a630e6d8) |
-| 8月13日 | Kimi | 人类幻想被证伪 | -  | [打开](https://www.kimi.com/share/1a2721f1-2522-88e4-8000-0000bb6002ac) |
-| 8月13日 | Kimi | 信息论与反馈控制 | -  | [打开](https://www.kimi.com/share/1a2721f4-8032-81e4-8000-0000d9e9808c) |
-| 8月11日 | Kimi | 系统稳定性与ROC | -  | [打开](https://www.kimi.com/share/1a272213-3e62-8bd9-8000-0000f6c00ebb) |
-| 8月10日 | Kimi | 余弦拉普拉斯逆 | -  | [打开](https://www.kimi.com/share/1a272216-b8a2-8e4c-8000-0000cfb6f4c6) |
-| 8月10日 | Kimi | 极点几何与稳定性 | -  | [打开](https://www.kimi.com/share/1a272219-fb12-85ed-8000-000090c82ac3) |
-| 8月10日 | Kimi | 复变函数留数定理 | -  | [打开](https://www.kimi.com/share/1a27221d-6d72-8aeb-8000-00005dd3669f) |
-| 8月10日 | Kimi | 双边单边拉普拉斯 | -  | [打开](https://www.kimi.com/share/1a272220-bd42-8342-8000-0000f1d69d00) |
-| 8月10日 | Kimi | 复数域极限定义推广 | -  | [打开](https://www.kimi.com/share/1a272224-3212-8bd6-8000-00003ea6ca7c) |
-| 8月9日 | Kimi | 拉普拉斯变换检查 | -  | [打开](https://www.kimi.com/share/1a272227-a342-8f5e-8000-000034ed1f3f) |
-| 8月9日 | Kimi | how to fix that | -  | [打开](https://www.kimi.com/share/1a27222a-da62-888e-8000-00003667f7e6) |
-| 8月8日 | Kimi | 神经信号OTA设计 | -  | [打开](https://www.kimi.com/share/1a27222e-5a52-88c9-8000-0000196f86af) |
-| 8月8日 | Kimi | 拉普拉斯收敛性 | -  | [打开](https://www.kimi.com/share/1a272231-c002-8f84-8000-00009c7708f8) |
-| 8月8日 | Kimi | Git 与 C 指针 | -  | [打开](https://www.kimi.com/share/1a272235-2bf2-8eb5-8000-0000a0598de1) |
-| 8月8日 | Kimi | 共模反馈电路 | -  | [打开](https://www.kimi.com/share/1a272238-7d32-8155-8000-0000baf43933) |
-| 8月7日 | Kimi | 傅里叶笔记PPT | -  | [打开](https://www.kimi.com/share/1a27223b-c452-81ad-8000-000039b2a0af) |
-| 8月7日 | Kimi | 傅里叶可视化方案 | -  | [打开](https://www.kimi.com/share/1a27223f-1662-8d61-8000-0000f543a575) |
-| 8月6日 | Kimi | 科尔与汤姆斯信息论 | -  | [打开](https://www.kimi.com/share/1a272264-0102-85fe-8000-00005f1206ed) |
-| 8月5日 | Kimi | 复向量几何意义 | -  | [打开](https://www.kimi.com/share/1a272267-60f2-81dc-8000-0000aa2c28b2) |
-| 8月3日 | Kimi | Flutter与Dart开源情况 | -  | [打开](https://www.kimi.com/share/1a2722b1-7f92-830f-8000-0000d34a3b1a) |
-| 8月1日 | Kimi | 双源模型验证 | -  | [打开](https://www.kimi.com/share/1a1423f4-61b2-88fc-8000-0000b6f9d254) |
-| 8月1日 | Kimi | 二端口网络参数详解 | -  | [打开](https://www.kimi.com/share/1a2722a0-cab2-8ab2-8000-000014032080) |
+| 8月31日 | Kimi | 信息量测度探讨 | 1  | [打开](https://www.kimi.com/share/1a26cf58-3de2-82a4-8000-000013e5580b) |
+| 8月29日 | Kimi | 列向量共面 | 4  | [打开](https://www.kimi.com/share/1a26cf5b-a242-8426-8000-00001f2a6b45) |
+| 8月28日 | Kimi | 模拟IC公式解析 | 4  | [打开](https://www.kimi.com/share/1a26cf5e-dfd2-8b1c-8000-00000dbb826d) |
+| 8月28日 | Kimi | 知乎文章阅读请求 | 1  | [打开](https://www.kimi.com/share/1a26cf62-3492-84ef-8000-00004ecea596) |
+| 8月28日 | Kimi | 知乎文章提问 | 1  | [打开](https://www.kimi.com/share/1a26cf30-fb72-80f2-8000-0000d954bf42) |
+| 8月28日 | Kimi | 导师研究方向应用场景 | 1  | [打开](https://www.kimi.com/share/1a2721cc-0ae2-8866-8000-0000ba8a17b7) |
+| 8月28日 | Kimi | 武侯祠海报配色 | 1  | [打开](https://www.kimi.com/share/1a2721cf-6b82-8495-8000-0000c4541841) |
+| 8月26日 | Kimi | what is ai infra | 1  | [打开](https://www.kimi.com/share/1a2721d2-bfb2-82b2-8000-0000df373a40) |
+| 8月25日 | Kimi | 模拟IC设计瓶颈 | 1  | [打开](https://www.kimi.com/share/1a2721d6-1a22-88ff-8000-0000113200fd) |
+| 8月24日 | Kimi | Big O Notation Explained | 1  | [打开](https://www.kimi.com/share/1a2721d9-7f12-82f3-8000-0000870c9df5) |
+| 8月22日 | Kimi | cpp缺失导致Spectre错误 | 2  | [打开](https://www.kimi.com/share/1a2721dc-d112-812d-8000-00007b875593) |
+| 8月21日 | Kimi | 网络协议端口概念 | 14  | [打开](https://www.kimi.com/share/1a2721e0-0cb2-8ae8-8000-00008aa43dd4) |
+| 8月19日 | Kimi | 链表内存存储详解 | 11  | [打开](https://www.kimi.com/share/1a2721e3-97a2-8951-8000-000069e3f391) |
+| 8月19日 | Kimi | 以太网与无线区别 | 17  | [打开](https://www.kimi.com/share/1a14c8cc-66e2-8bb9-8000-0000d03ffc46) |
+| 8月18日 | Kimi | 股票风险收益分担 | 4  | [打开](https://www.kimi.com/share/1a2721e6-f6a2-80ee-8000-00003b891937) |
+| 8月18日 | Kimi | Loops and Recursion Explained | 2  | [打开](https://www.kimi.com/share/1a2721ea-7092-864d-8000-0000d9bf0f1a) |
+| 8月14日 | Kimi | git config缺 | 1  | [打开](https://www.kimi.com/share/1a2721ed-b0c2-8a32-8000-0000a630e6d8) |
+| 8月13日 | Kimi | 人类幻想被证伪 | 2  | [打开](https://www.kimi.com/share/1a2721f1-2522-88e4-8000-0000bb6002ac) |
+| 8月13日 | Kimi | 信息论与反馈控制 | 2  | [打开](https://www.kimi.com/share/1a2721f4-8032-81e4-8000-0000d9e9808c) |
+| 8月11日 | Kimi | 系统稳定性与ROC | 8  | [打开](https://www.kimi.com/share/1a272213-3e62-8bd9-8000-0000f6c00ebb) |
+| 8月10日 | Kimi | 余弦拉普拉斯逆 | 1  | [打开](https://www.kimi.com/share/1a272216-b8a2-8e4c-8000-0000cfb6f4c6) |
+| 8月10日 | Kimi | 极点几何与稳定性 | 2  | [打开](https://www.kimi.com/share/1a272219-fb12-85ed-8000-000090c82ac3) |
+| 8月10日 | Kimi | 复变函数留数定理 | 1  | [打开](https://www.kimi.com/share/1a27221d-6d72-8aeb-8000-00005dd3669f) |
+| 8月10日 | Kimi | 双边单边拉普拉斯 | 5  | [打开](https://www.kimi.com/share/1a272220-bd42-8342-8000-0000f1d69d00) |
+| 8月10日 | Kimi | 复数域极限定义推广 | 1  | [打开](https://www.kimi.com/share/1a272224-3212-8bd6-8000-00003ea6ca7c) |
+| 8月9日 | Kimi | 拉普拉斯变换检查 | 2  | [打开](https://www.kimi.com/share/1a272227-a342-8f5e-8000-000034ed1f3f) |
+| 8月9日 | Kimi | how to fix that | 1  | [打开](https://www.kimi.com/share/1a27222a-da62-888e-8000-00003667f7e6) |
+| 8月8日 | Kimi | 神经信号OTA设计 | 9  | [打开](https://www.kimi.com/share/1a27222e-5a52-88c9-8000-0000196f86af) |
+| 8月8日 | Kimi | 拉普拉斯收敛性 | 3  | [打开](https://www.kimi.com/share/1a272231-c002-8f84-8000-00009c7708f8) |
+| 8月8日 | Kimi | Git 与 C 指针 | 1  | [打开](https://www.kimi.com/share/1a272235-2bf2-8eb5-8000-0000a0598de1) |
+| 8月8日 | Kimi | 共模反馈电路 | 1  | [打开](https://www.kimi.com/share/1a272238-7d32-8155-8000-0000baf43933) |
+| 8月7日 | Kimi | 傅里叶笔记PPT | 1  | [打开](https://www.kimi.com/share/1a27223b-c452-81ad-8000-000039b2a0af) |
+| 8月7日 | Kimi | 傅里叶可视化方案 | 3  | [打开](https://www.kimi.com/share/1a27223f-1662-8d61-8000-0000f543a575) |
+| 8月6日 | Kimi | 科尔与汤姆斯信息论 | 4  | [打开](https://www.kimi.com/share/1a272264-0102-85fe-8000-00005f1206ed) |
+| 8月5日 | Kimi | 复向量几何意义 | 3  | [打开](https://www.kimi.com/share/1a272267-60f2-81dc-8000-0000aa2c28b2) |
+| 8月3日 | Kimi | Flutter与Dart开源情况 | 11  | [打开](https://www.kimi.com/share/1a2722b1-7f92-830f-8000-0000d34a3b1a) |
+| 8月1日 | Kimi | 双源模型验证 | 9  | [打开](https://www.kimi.com/share/1a1423f4-61b2-88fc-8000-0000b6f9d254) |
+| 8月1日 | Kimi | 二端口网络参数详解 | 1  | [打开](https://www.kimi.com/share/1a2722a0-cab2-8ab2-8000-000014032080) |
 | 8月* | DeepSeek | VS Code Git红绿含义 | 1 | [打开](https://chat.deepseek.com/share/p4q4stozl242cl88xn) |
 | 8月* | DeepSeek | Git spawn ENOENT fix | 4 | [打开](https://chat.deepseek.com/share/0jx11suwc8kuwex696) |
 | 8月* | DeepSeek | 噪声四端网络理论讲解 | 1 | [打开](https://chat.deepseek.com/share/2l0jpbht9ubfbzjphe) |
@@ -292,17 +292,17 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
-| 7月30日 | Kimi | 贝叶斯公式表 | -  | [打开](https://www.kimi.com/share/1a2722a5-1ae2-8a77-8000-0000d4923ade) |
-| 7月30日 | Kimi | 人类感知与概率论 | -  | [打开](https://www.kimi.com/share/1a114059-ed72-8cd5-8000-000002ebba2c) |
-| 7月29日 | Kimi | PVT与工艺角 | -  | [打开](https://www.kimi.com/share/1a272276-4e32-8761-8000-00002ad59667) |
-| 7月29日 | Kimi | 算法与芯片设计 | -  | [打开](https://www.kimi.com/share/1a272279-7102-8cd6-8000-0000ddc64304) |
-| 7月28日 | Kimi | 拉普拉斯阻抗为何 | -  | [打开](https://www.kimi.com/share/1a27227c-e3b2-8302-8000-000064f38f74) |
-| 7月26日 | Kimi | kimi文章总结 | -  | [打开](https://www.kimi.com/share/1a272280-4032-84c5-8000-00003d3d66b7) |
-| 7月26日 | Kimi | Kimi文章摘要 | -  | [打开](https://www.kimi.com/share/1a272283-9402-8074-8000-000028207806) |
-| 7月21日 | Kimi | MOS饱和区电流源 | -  | [打开](https://www.kimi.com/share/1a272286-f362-8588-8000-0000ef6c534e) |
-| 7月12日 | Kimi | 噪声是零输入 | -  | [打开](https://www.kimi.com/share/1a2722a9-3a82-8e7b-8000-0000045c6f04) |
-| 7月12日 | Kimi | 脑电信号特点 | -  | [打开](https://www.kimi.com/share/1a272290-3a42-8df7-8000-0000417d2af3) |
-| 7月4日 | Kimi | 脑机接口先进器件 | -  | [打开](https://www.kimi.com/share/1a272293-6dd2-80e7-8000-0000d522b271) |
+| 7月30日 | Kimi | 贝叶斯公式表 | 7  | [打开](https://www.kimi.com/share/1a2722a5-1ae2-8a77-8000-0000d4923ade) |
+| 7月30日 | Kimi | 人类感知与概率论 | 20  | [打开](https://www.kimi.com/share/1a114059-ed72-8cd5-8000-000002ebba2c) |
+| 7月29日 | Kimi | PVT与工艺角 | 2  | [打开](https://www.kimi.com/share/1a272276-4e32-8761-8000-00002ad59667) |
+| 7月29日 | Kimi | 算法与芯片设计 | 3  | [打开](https://www.kimi.com/share/1a272279-7102-8cd6-8000-0000ddc64304) |
+| 7月28日 | Kimi | 拉普拉斯阻抗为何 | 5  | [打开](https://www.kimi.com/share/1a27227c-e3b2-8302-8000-000064f38f74) |
+| 7月26日 | Kimi | kimi文章总结 | 1  | [打开](https://www.kimi.com/share/1a272280-4032-84c5-8000-00003d3d66b7) |
+| 7月26日 | Kimi | Kimi文章摘要 | 1  | [打开](https://www.kimi.com/share/1a272283-9402-8074-8000-000028207806) |
+| 7月21日 | Kimi | MOS饱和区电流源 | 1  | [打开](https://www.kimi.com/share/1a272286-f362-8588-8000-0000ef6c534e) |
+| 7月12日 | Kimi | 噪声是零输入 | 1  | [打开](https://www.kimi.com/share/1a2722a9-3a82-8e7b-8000-0000045c6f04) |
+| 7月12日 | Kimi | 脑电信号特点 | 2  | [打开](https://www.kimi.com/share/1a272290-3a42-8df7-8000-0000417d2af3) |
+| 7月4日 | Kimi | 脑机接口先进器件 | 2  | [打开](https://www.kimi.com/share/1a272293-6dd2-80e7-8000-0000d522b271) |
 | 7月* | DeepSeek | 概率论决定论讨论 | 1 | [打开](https://chat.deepseek.com/share/levwmz5k6dslar9fvo) |
 | 7月* | DeepSeek | LTI特征函数线性代数类比 | 6 | [打开](https://chat.deepseek.com/share/j6p70qqfkyobitlwtd) |
 | 7月* | DeepSeek | 输入增强型CCIA论文解读1 | 6 | [打开](https://chat.deepseek.com/share/ofbeahzc8llm4rk83h) |
