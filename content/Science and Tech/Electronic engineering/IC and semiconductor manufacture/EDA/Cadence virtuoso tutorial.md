@@ -26,8 +26,9 @@ link： https://www.doubao.com/thread/xW4cYwvOO1uk6nhjl
 i create and edir `cds.lib` first
 
 ```vim
-DEFINE smic18mmrf /home/userhush/Program/eda/cadence/pdks/pdks_after_extraction/SMIC_018_MMRFsmic18mmrf
+DEFINE smic18mmrf /home/userhush/Program/eda/cadence/pdks/pdks_after_extraction/SMIC_018_MMRF/smic18mmrf
 ```
+
 
 then the `smic18mmrf` appears int the library manager
 
