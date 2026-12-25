@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-12-23 09:18（北京时间）
+> 最后更新：2026-12-25 09:05（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -8,6 +8,9 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
+| 12月24日* | DeepSeek | 单纯形法c1c2来源 | 1 | [打开](https://chat.deepseek.com/share/olb0zh0aydqfhwl4w6) |
+| 12月23日* | DeepSeek | 线性规划对偶与两阶段法 | 1 | [打开](https://chat.deepseek.com/share/wtc4qtpf6c8uxt17a2) |
+| 12月23日* | DeepSeek | 认同控制AI观点 | 1 | [打开](https://chat.deepseek.com/share/fgmh5jstpklubivd7t) |
 | 12月19日* | DeepSeek | 测量准确性的哲学 | 3 | [打开](https://chat.deepseek.com/share/iadr3o449aiy83apeh) |
 | 12月17日* | DeepSeek | 复数增益幅相视角 | 1 | [打开](https://chat.deepseek.com/share/zfjiznp6q33bcamspz) |
 | 12月16日* | DeepSeek | 偏导数与梯度关系 | 2 | [打开](https://chat.deepseek.com/share/zak1rybayrcd9sx6s3) |
