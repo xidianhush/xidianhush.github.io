@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-12-27 09:03（北京时间）
+> 最后更新：2026-12-28 09:16（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -8,6 +8,7 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
+| 12月27日* | DeepSeek | x横杠含义解释 | 1 | [打开](https://chat.deepseek.com/share/xc16j8c55vkbdn4w64) |
 | 12月25日* | DeepSeek | ADC符号表示误差思考 | 2 | [打开](https://chat.deepseek.com/share/255i74dhyv37fjl2wt) |
 | 12月24日* | DeepSeek | 单纯形法c1c2来源 | 1 | [打开](https://chat.deepseek.com/share/olb0zh0aydqfhwl4w6) |
 | 12月23日* | DeepSeek | 线性规划对偶与两阶段法 | 1 | [打开](https://chat.deepseek.com/share/wtc4qtpf6c8uxt17a2) |
