@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-12-29 09:06（北京时间）
+> 最后更新：2026-12-30 09:05（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -8,6 +8,8 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
+| 12月29日* | DeepSeek | 进位是符号规则 | 1 | [打开](https://chat.deepseek.com/share/xu1dnk75ytabhqina0) |
+| 2026年12月29日 | Kimi | 模电中热电压V_T与玻尔兹曼常数和q有何关系？ | 1 | [打开](https://www.kimi.com/share/1a2c47a6-d862-8278-8000-00009c9283df) |
 | 12月27日* | DeepSeek | x横杠含义解释 | 1 | [打开](https://chat.deepseek.com/share/xc16j8c55vkbdn4w64) |
 | 12月25日* | DeepSeek | ADC符号表示误差思考 | 2 | [打开](https://chat.deepseek.com/share/255i74dhyv37fjl2wt) |
 | 12月24日* | DeepSeek | 单纯形法c1c2来源 | 1 | [打开](https://chat.deepseek.com/share/olb0zh0aydqfhwl4w6) |
