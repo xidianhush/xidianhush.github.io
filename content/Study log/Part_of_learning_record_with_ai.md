@@ -1,5 +1,5 @@
 # 部分学习记录
-> 最后更新：2026-12-31 09:02（北京时间）
+> 最后更新：2027-01-01 09:05（北京时间）
 ---
 
 ## 一、按日期汇总
@@ -8,6 +8,7 @@
 
 | 日期 | 平台 | 对话标题 | 组数 | 链接 |
 |------|------|----------|------|------|
+| 12月31日* | DeepSeek | 机械逻辑门可行 | 1 | [打开](https://chat.deepseek.com/share/75i9ovtgyc4ytlq8xk) |
 | 12月30日* | DeepSeek | 单纯形法推导答疑 | 5 | [打开](https://chat.deepseek.com/share/pgjulaesyfec1mwowj) |
 | 12月30日* | DeepSeek | 祈使句信息量差异 | 2 | [打开](https://chat.deepseek.com/share/zyczn9mobklfrxa8wf) |
 | 12月30日* | DeepSeek | 精确线搜索步长推导 | 3 | [打开](https://chat.deepseek.com/share/pfx981mu38rrjwzrez) |
